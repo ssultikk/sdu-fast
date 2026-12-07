@@ -4,13 +4,28 @@
 
 INF 106 Research Project · Track: Software Development · Topic S6 (a web application with a database and SQL)
 
-Team: Sultan Makulbek, Ulan Kaiyrzhanuly, Roman Chuyev, Symbat Mombek
+Team: [Name Surname], [Name Surname], [Name Surname], [Name Surname]
 
 ![ER diagram](docs/er-diagram.png)
 
 ## The problem
 
 Every day at lunch there are long queues in the canteen and coffee places at SDU. Students lose a big part of their break in the queue. Teachers are often busy between classes and have no time to go and buy food.
+
+## Our survey (72 SDU students)
+
+We asked SDU students with a Google Forms survey (10 questions, 72 answers). Full results: [`data/survey-results.csv`](data/survey-results.csv), screenshots: [`docs/survey-screenshots.pdf`](docs/survey-screenshots.pdf).
+
+| Question | Answer |
+|---|---|
+| How often do you wait in a queue at the canteen? | 44% often or always |
+| How often do you have only 5–10 minutes to get food? | 40% often or always |
+| 10 minutes between classes and you want a coffee? | 53% skip it or wait until later |
+| Studying in the library and want a coffee? | 26% would order it if delivery was available |
+| How useful is food delivery to your classroom? | 42% quite or very useful |
+| If delivery inside SDU existed, how often would you use it? | 40% often or very often (only 7% never) |
+
+Limit: it is a convenience sample (we asked students we know), not a random sample.
 
 ## Our solution
 
@@ -98,6 +113,7 @@ Some design choices:
 - The data lives in one browser. For real use we need a server and a shared database in the cloud, so the student's phone and the kitchen use the same data.
 - Sign in with the SDU account and two-factor authentication.
 - Real online payment through a bank.
+- Delivery for students to fixed points (library, Wi-Fi Zone): 26% of students in our survey want it.
 - Demand forecast (how many portions to cook) with machine learning, using the order history.
 
 ## Repository
@@ -109,8 +125,10 @@ database/queries.sql        12 SQL queries
 database/sdu-fast-demo.sqlite
 data/menu.xlsx              source menu (3 places, 107 items)
 data/classrooms.xltx        source list of SDU rooms
+data/survey-results.csv     our survey: 72 SDU students, 10 questions
 docs/er-diagram.png         ER diagram
 docs/SDU Fast Research Paper.docx
+docs/survey-screenshots.pdf
 ```
 
 ## Research we used
