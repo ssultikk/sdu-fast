@@ -4,7 +4,7 @@
 
 INF 106 Research Project · Track: Software Development · Topic S6 (a web application with a database and SQL)
 
-Team: [Name Surname], [Name Surname], [Name Surname], [Name Surname]
+Team: Sultan Makulbek, Ulan Kaiyrzhanuly, Roman Chuyev, Symbat Mombek
 
 ![ER diagram](docs/er-diagram.png)
 
