@@ -1,0 +1,51 @@
+question_id,question,answer,students,percent,total_answers
+Q1,How often do you buy food or drinks at the university?,Never,0,0.0,72
+Q1,How often do you buy food or drinks at the university?,Rarely,11,15.3,72
+Q1,How often do you buy food or drinks at the university?,Sometimes,20,27.8,72
+Q1,How often do you buy food or drinks at the university?,Often,22,30.6,72
+Q1,How often do you buy food or drinks at the university?,Always,19,26.4,72
+Q2,How often do you feel that you don't have enough time to go to the canteen?,Never,3,4.2,72
+Q2,How often do you feel that you don't have enough time to go to the canteen?,Rarely,16,22.2,72
+Q2,How often do you feel that you don't have enough time to go to the canteen?,Sometimes,28,38.9,72
+Q2,How often do you feel that you don't have enough time to go to the canteen?,Often,14,19.4,72
+Q2,How often do you feel that you don't have enough time to go to the canteen?,Always,11,15.3,72
+Q3,How often do you have to wait in a queue at the canteen?,Never,3,4.2,72
+Q3,How often do you have to wait in a queue at the canteen?,Rarely,14,19.4,72
+Q3,How often do you have to wait in a queue at the canteen?,Sometimes,23,31.9,72
+Q3,How often do you have to wait in a queue at the canteen?,Often,19,26.4,72
+Q3,How often do you have to wait in a queue at the canteen?,Always,13,18.1,72
+Q4,How often do you buy coffee or a snack between classes?,Never,4,5.6,72
+Q4,How often do you buy coffee or a snack between classes?,Rarely,15,20.8,72
+Q4,How often do you buy coffee or a snack between classes?,Sometimes,25,34.7,72
+Q4,How often do you buy coffee or a snack between classes?,Often,16,22.2,72
+Q4,How often do you buy coffee or a snack between classes?,Always,12,16.7,72
+Q5,How often do you eat or drink while studying?,Never,3,4.3,70
+Q5,How often do you eat or drink while studying?,Rarely,18,25.7,70
+Q5,How often do you eat or drink while studying?,Sometimes,16,22.9,70
+Q5,How often do you eat or drink while studying?,Often,19,27.1,70
+Q5,How often do you eat or drink while studying?,Always,14,20.0,70
+Q6,How often are you in a situation where you have only 5-10 minutes to get food?,Never,2,2.8,72
+Q6,How often are you in a situation where you have only 5-10 minutes to get food?,Rarely,14,19.4,72
+Q6,How often are you in a situation where you have only 5-10 minutes to get food?,Sometimes,27,37.5,72
+Q6,How often are you in a situation where you have only 5-10 minutes to get food?,Often,14,19.4,72
+Q6,How often are you in a situation where you have only 5-10 minutes to get food?,Always,15,20.8,72
+Q7,You have only 10 minutes between classes and want a coffee. What would you most likely do?,Go to the canteen,15,20.8,72
+Q7,You have only 10 minutes between classes and want a coffee. What would you most likely do?,Wait until later,17,23.6,72
+Q7,You have only 10 minutes between classes and want a coffee. What would you most likely do?,Sometimes,7,9.7,72
+Q7,You have only 10 minutes between classes and want a coffee. What would you most likely do?,Ask someone to buy it for me,12,16.7,72
+Q7,You have only 10 minutes between classes and want a coffee. What would you most likely do?,Skip the coffee,21,29.2,72
+Q8,You study in the library or Wi-Fi Zone and want a coffee or a snack. What would you most likely do?,Go to the canteen,11,15.3,72
+Q8,You study in the library or Wi-Fi Zone and want a coffee or a snack. What would you most likely do?,Wait until later,21,29.2,72
+Q8,You study in the library or Wi-Fi Zone and want a coffee or a snack. What would you most likely do?,Ask someone to bring it,12,16.7,72
+Q8,You study in the library or Wi-Fi Zone and want a coffee or a snack. What would you most likely do?,Stop studying and go get it,9,12.5,72
+Q8,You study in the library or Wi-Fi Zone and want a coffee or a snack. What would you most likely do?,I would order it if delivery was available,19,26.4,72
+Q9,How useful would it be to receive your food or drink in your classroom or another chosen location?,Not useful at all,6,8.3,72
+Q9,How useful would it be to receive your food or drink in your classroom or another chosen location?,Slightly useful,15,20.8,72
+Q9,How useful would it be to receive your food or drink in your classroom or another chosen location?,Moderately useful,21,29.2,72
+Q9,How useful would it be to receive your food or drink in your classroom or another chosen location?,Quite useful,14,19.4,72
+Q9,How useful would it be to receive your food or drink in your classroom or another chosen location?,Very useful,16,22.2,72
+Q10,"If food delivery inside the university were available, how often would you use it?",Never,5,6.9,72
+Q10,"If food delivery inside the university were available, how often would you use it?",Rarely,14,19.4,72
+Q10,"If food delivery inside the university were available, how often would you use it?",Sometimes,24,33.3,72
+Q10,"If food delivery inside the university were available, how often would you use it?",Often,13,18.1,72
+Q10,"If food delivery inside the university were available, how often would you use it?",Very often,16,22.2,72
